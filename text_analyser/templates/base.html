@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Аналізатор тексту{% endblock %}</title>
+    <style>
+        body {font-family: Arial, sans-serif; margin: 40px; background-color: #f0f0f0;}
+        nav {background: #333; padding: 15px;border-radius: 5px;}
+        .container { background: white; padding: 25px; margin-top: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body>
+    <nav>
+        <strong style="color: white; font-size: 24px;">Аналізатор тексту</strong>
+        <a href="/" style="color: white; text-decoration: none; font-size: 20px;">Головна</a>
+    </nav>
+    <div class="container">
+
+        {% block content %}
+        {% endblock %}
+
+    </div>
+    <footer style="margin-top: 20px; text-align: center; color: #888; font-size: 12px;">
+        &copy; 2024 Розумний Лічильник Тексту
+    </footer>
+</body>
+</html>

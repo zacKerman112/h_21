@@ -1,0 +1,12 @@
+{% extends "base.html" %} {% block title %} Аналіз вашого тексту {% endblock %} {% block content %} <h2>Вставте ваш текст нижче</h2>
+    <form method="POST">
+        {% csrf_token %}
+        <textarea name="user_text" placeholder="Тут ваш текст..."></textarea>
+        <button type="submit">Аналізувати</button>
+    </form>
+    
+    {% if results %}
+        <hr>
+        <p>Кількість слів: {{ results.words }}</p>
+    {% endif %}
+{% endblock %}
